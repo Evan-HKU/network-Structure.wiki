@@ -14,3 +14,10 @@
 ![0081](https://github.com/Evan-HKU/network-Structure/assets/129251142/f245effd-d132-47e0-a437-78f7f3d4b3da)
 
 此时注意，在此强调：上图中batchsize=4表示此时一次喂入网络的有4张图片，timestep=28则指的是我们将每一张图片都分割成28个时刻，分别喂给每一个LSTM单元
+
+PyTorch中使用LSTM处理变长序列
+
+使用LSTM算法处理的序列经常是变长的，这里介绍一下PyTorch框架下使用LSTM模型处理变长序列的方法。需要使用到PyTorch中torch.nn.utils包中的pack_padded_sequence()和pad_packed_sequence()两个函数。pack：压缩；pad：填充。
+
+def pack_padded_sequence(input, lengths, batch_first=False, enforce_sorted=True):
+def pad_packed_sequence(sequence, batch_first=False, padding_value=0.0, total_length=None)
