@@ -1,6 +1,6 @@
 Welcome to the network-Structure wiki!
 
-**********************************************************RNN network Structure**********************************************************
+### ### ### ### RNN network Structure
 <img width="1226" alt="截屏2023-06-07 14 22 31" src="https://github.com/Evan-HKU/network-Structure/assets/129251142/8cfa84d8-5c32-4154-b5a1-f0ee52413852">
 RNN的函数调用方法
 
@@ -20,7 +20,7 @@ RNN的函数调用方法
         print("Output shape:", output.shape)
         print("Hidden state shape:", hidden_n.shape)
 
-**********************************************************LSTM netwrok Structure**********************************************************
+### ### ### LSTM netwrok Structure
 <img width="1226" alt="截屏2023-06-07 14 21 27" src="https://github.com/Evan-HKU/network-Structure/assets/129251142/f5ccf003-9f71-44d4-80ad-064efa06ae43">
 每张图片形状都是[28*28]
 所以，对于整个数据集来说：我们第一步要做的就是将其reshape成[batchsize,high,width]的这种形式；然后第二步就是将其按行分割成28个部分，变成[timestep,batchsize,dim]。以batchsize = 4为例，可以画出如下示意图：（题主请注意，此时的batchsize=4就是指一共有4张图片，而timestep=28则指的是我们将一张图片分割成28个时刻）
