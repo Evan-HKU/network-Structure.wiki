@@ -23,7 +23,8 @@ def pack_padded_sequence(input, lengths, batch_first=False, enforce_sorted=True)
 
 def pad_packed_sequence(sequence, batch_first=False, padding_value=0.0, total_length=None)
 
-参数
+**参数**
+
 input_size ：输入的维度
 
 hidden_size：h的维度
@@ -38,6 +39,7 @@ bidirectional ：是否双向传播，默认值为False
 
 输入
 **Inputs: input, (h_0, c_0)**
+
 Input输入维度是(seq_len, batch, input_size)，即（句子中字的数量，批量大小，每个字向量的长度）
 h_0 的维度(num_layers * num_directions, batch, hidden_size)，即（层数∗ *∗LSTM方向数量(单向或者双向)，批量大小，隐藏向量维度）
 c_0 的维度 (num_layers * num_directions, batch, hidden_size)，即（层数∗ *∗LSTM方向数量，隐藏向量维度）
@@ -46,6 +48,7 @@ If (h_0, c_0) is not provided, both h_0 and c_0 default to zero，h_0和c_0的�
 
 输出
 **Outputs: output, (h_n, c_n)**
+
 output 输出维度 (seq_len, batch, num_directions * hidden_size)，即（句子中字的数量，批量大小，LSTM方向数量∗ *∗隐藏向量维度）
 h_n 维度 (num_layers * num_directions, batch, hidden_size)
 c_n 维度 (num_layers * num_directions, batch, hidden_size)
