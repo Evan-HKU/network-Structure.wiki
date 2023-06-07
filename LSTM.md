@@ -20,4 +20,5 @@ PyTorch中使用LSTM处理变长序列
 使用LSTM算法处理的序列经常是变长的，这里介绍一下PyTorch框架下使用LSTM模型处理变长序列的方法。需要使用到PyTorch中torch.nn.utils包中的pack_padded_sequence()和pad_packed_sequence()两个函数。pack：压缩；pad：填充。
 
 def pack_padded_sequence(input, lengths, batch_first=False, enforce_sorted=True):
+
 def pad_packed_sequence(sequence, batch_first=False, padding_value=0.0, total_length=None)
